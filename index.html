@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Hashiras : はしら</title>
+    <link rel="stylesheet" href="CSS/hashira_CSS.css">
+    <link rel="stylesheet" href="CSS/normalize.css">
+    <link rel="icon" href="assets/hashiras/Demonslayer.png" type="image/x-icon">
+</head>
+<body>
+
+<section class="Main-ImageSet">
+    <div class="container">
+        <div class="gallery">
+            <div class="img-box"><h3>Giyu Tomioka</h3></div>
+            <div class="img-box"><h3>Gyomei Himejima</h3></div>
+            <div class="img-box"><h3>Muichiro Tokito</h3></div>
+            <div class="img-box"><h3>Obanai Iguro</h3></div>
+            <div class="img-box"><h3>Sanemi Shinazugawa</h3></div>
+            <div class="img-box"><h3>Tengen Uzui</h3></div>
+            <div class="img-box"><h3>Kyojuro Rengoku</h3></div>
+            <div class="img-box"><h3>Shinobu Kocho</h3></div>
+            <div class="img-box"><h3>Mitsuri Kanroji</h3></div>
+            <div class="img-box"><h3>Tanjiro</h3></div>
+            <div class="img-box"><h3>Inosuke</h3></div>
+            <div class="img-box"><h3>Zenitsu</h3></div>
+        </div>
+    </div>
+</section>
+
+<section class="Card-ring">
+    <div class="banner">
+        <div class="slider" style="--quantity: 12">
+            <div class="item" style="--position:1" data-cor="#3b82f6"><img src="assets/hashiras/giyu%20tomioka.jpeg" alt=""></div>
+            <div class="item" style="--position:2" data-cor="#ef4444"><img src="assets/hashiras/Gyomei%20Himejima.jpg" alt=""></div>
+            <div class="item" style="--position:3" data-cor="#22c55e"><img src="assets/hashiras/Inozuke.jpeg" alt=""></div>
+            <div class="item" style="--position:4" data-cor="#06b6d4"><img src="assets/hashiras/muchiro%20Tokito.jpeg" alt=""></div>
+            <div class="item" style="--position:5" data-cor="#f97316"><img src="assets/hashiras/Nezuko.jpg" alt=""></div>
+            <div class="item" style="--position:6" data-cor="#8b5cf6"><img src="assets/hashiras/Obanai%20Iguro.jpg" alt=""></div>
+            <div class="item" style="--position:7" data-cor="#9ca3af"><img src="assets/hashiras/Sanemi%20Shinazugawa.jpeg" alt=""></div>
+            <div class="item" style="--position:8" data-cor="#f43f5e"><img src="assets/hashiras/Tanjiro.jpeg" alt=""></div>
+            <div class="item" style="--position:9" data-cor="#eab308"><img src="assets/hashiras/Zenitsu.jpeg" alt=""></div>
+            <div class="item" style="--position:10" data-cor="#f97316"><img src="assets/hashiras/☆%20Rengoku%20Kyoujoro.jpeg" alt=""></div>
+            <div class="item" style="--position:11" data-cor="#d946ef"><img src="assets/hashiras/𝐒𝐡𝐢𝐧𝐨𝐛𝐮%20𝐊𝐨𝐜𝐡𝐨💜🔮🦋.jpeg" alt=""></div>
+            <div class="item" style="--position:12" data-cor="#ec4899"><img src="assets/hashiras/233992.jpg" alt=""></div>
+        </div>
+
+        <div class="content">
+            <h1 data-content="INFINITY CASTLE">INFINITY CASTLE</h1>
+            <div class="author">
+                <div class="author-info">
+                    <div class="author-text">
+                        <p><b>KryptoBrute</b></p>
+                        <p>A website to test the limits of AI using CSS and HTML, while talking a little bit about my favorite anime.</p>
+                        <p><a href="https://instagram.com/souzx.sk8" target="_blank" class="instagram-link">@kryptobrute</a></p>
+                    </div>
+                    <div class="profile-picture">
+                        <img src="assets/hashiras/perfil.jpg" alt="Profile">
+                        <div class="neon-glow"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="model" id="muzan"></div>
+        </div>
+    </div>
+</section>
+
+<!-- MODAL -->
+<div id="personagemModal" class="modal">
+    <div class="modal-content">
+        <span class="fechar">&times;</span>
+        <h2 id="personagemNome"></h2>
+        <p id="personagemInfo"></p>
+        <p id="personagemResp" class="respiração"></p>
+    </div>
+</div>
+
+<script>
+const dadosPersonagens = {
+    1: { nome: "Giyu Tomioka", info: "Hashira da Agua. Um espadachim calmo e reservado que carrega o peso do passado. Foi ele quem salvou Tanjiro e Nezuko no comeco da historia.", resp: "Respiração da Agua", cor: "#3b82f6" },
+    2: { nome: "Gyomei Himejima", info: "Hashira da Pedra. Considerado o Hashira mais forte, mesmo sendo cego. Um gigante gentil que chora constantemente pelos outros.", resp: "Respiração da Pedra", cor: "#ef4444" },
+    3: { nome: "Inosuke Hashibira", info: "Usuario da Respiração da Besta. Um guerreiro selvagem que usa uma mascara de javali e foi criado por javalis nas montanhas.", resp: "Respiração da Besta", cor: "#22c55e" },
+    4: { nome: "Muichiro Tokito", info: "Hashira da Névoa. Um prodigio que se tornou Hashira em apenas 2 meses. Distraido mas extremamente talentoso.", resp: "Respiração da Névoa", cor: "#06b6d4" },
+    5: { nome: "Nezuko Kamado", info: "Irma mais nova de Tanjiro. Foi transformada em Oni mas ainda protege os humanos. Nao precisa de sangue humano.", resp: "Arte de Sangue Demoníaca", cor: "#f97316" },
+    6: { nome: "Obanai Iguro", info: "Hashira da Serpente. Usa uma espada torta como uma cobra. Tem uma cobra chamada Kaburamaru ao seu redor.", resp: "Respiração da Serpente", cor: "#8b5cf6" },
+    7: { nome: "Sanemi Shinazugawa", info: "Hashira do Vento. Extremamente agressivo e cheio de cicatrizes. Irmao mais velho de Genya.", resp: "Respiração do Vento", cor: "#9ca3af" },
+    8: { nome: "Tanjiro Kamado", info: "O protagonista. Um jovem gentil que luta para transformar sua irma Nezuko de volta em humana. Tem uma testa de ferro.", resp: "Respiração do Sol", cor: "#f43f5e" },
+    9: { nome: "Zenitsu Agatsuma", info: "Um espadachim medroso que so luta com tudo quando esta dormindo. Usa apenas a primeira forma do trovao.", resp: "Respiração do Trovão", cor: "#eab308" },
+    10: { nome: "Kyojuro Rengoku", info: "Hashira do Fogo. Um guerreiro de espirito ardente e coracao puro. Sua frase e 'Delicioso!'.", resp: "Respiração da Chama", cor: "#f97316" },
+    11: { nome: "Shinobu Kocho", info: "Hashira do Inseto. Nao tem forca para decapitar onis, entao usa veneno de glicinia. Sempre sorri, mas esconde muita raiva.", resp: "Respiração do Inseto", cor: "#d946ef" },
+    12: { nome: "Mitsuri Kanroji", info: "Hashira do Amor. Tem uma forca fisica sobre-humana e uma espada flexivel parecida com uma fita. Come muito.", resp: "Respiração do Amor", cor: "#ec4899" },
+    muzan: { nome: "Muzan Kibutsuji", info: "O rei dos demonios. O primeiro e mais poderoso Oni existente. Responsavel por transformar Nezuko em Oni e matar a familia de Tanjiro. Pode mudar de forma e controlar todos os Onis.", resp: "Linhagem Demoníaca", cor: "#dc2626" }
+};
+
+const cards = document.querySelectorAll('.slider .item');
+const modal = document.getElementById('personagemModal');
+const modalContent = document.querySelector('.modal-content');
+const nomeEl = document.getElementById('personagemNome');
+const infoEl = document.getElementById('personagemInfo');
+const respEl = document.getElementById('personagemResp');
+
+function abrirModal(personagem) {
+    nomeEl.textContent = personagem.nome;
+    infoEl.textContent = personagem.info;
+    respEl.textContent = personagem.resp;
+    
+    modalContent.style.border = `3px solid ${personagem.cor}`;
+    modalContent.style.boxShadow = `0 0 40px ${personagem.cor}`;
+    respEl.style.borderLeftColor = personagem.cor;
+    respEl.style.borderRightColor = personagem.cor;
+    respEl.style.color = personagem.cor;
+    
+    nomeEl.style.background = `linear-gradient(135deg, ${personagem.cor}, #ffffff)`;
+    nomeEl.style.backgroundClip = 'text';
+    nomeEl.style.webkitBackgroundClip = 'text';
+    nomeEl.style.webkitTextFillColor = 'transparent';
+    
+    modal.style.display = 'flex';
+    
+    setTimeout(() => {
+        modalContent.style.animation = 'modalEntrada 0.3s ease-out';
+    }, 10);
+}
+
+cards.forEach(card => {
+    card.style.cursor = 'pointer';
+    card.addEventListener('click', function(e) {
+        e.stopPropagation();
+        let posicao = this.style.getPropertyValue('--position');
+        if (!posicao) {
+            const style = window.getComputedStyle(this);
+            posicao = style.getPropertyValue('--position');
+        }
+        posicao = parseInt(posicao);
+        const personagem = dadosPersonagens[posicao];
+        if (personagem) abrirModal(personagem);
+    });
+});
+
+const muzan = document.getElementById('muzan');
+if (muzan) {
+    muzan.style.cursor = 'pointer';
+    muzan.addEventListener('click', function(e) {
+        e.stopPropagation();
+        abrirModal(dadosPersonagens['muzan']);
+    });
+}
+
+document.querySelector('.fechar').addEventListener('click', () => modal.style.display = 'none');
+window.addEventListener('click', (e) => { if (e.target === modal) modal.style.display = 'none'; });
+</script>
+
+</body>
+</html>
